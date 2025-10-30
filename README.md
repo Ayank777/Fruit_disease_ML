@@ -31,7 +31,8 @@ venv\Scripts\activate # Windows
 pip install requirements.txt
 
 4. .pth and archive(1)
-The above two files are of trained model and data set and it has to be included in the folder which is pulled from the github 
+The above two files are of trained model and data set and it has to be included in the folder which is pulled from the github .
+It is given in the Zip file provided while submition
 ## Usage
 
 To run the Streamlit app locally:
