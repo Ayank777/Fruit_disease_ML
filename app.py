@@ -10,8 +10,8 @@ import os
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 # --- Dataset Path & Model Path ---
-dataset_dir = r"D:\archive (1)"
-model_path = r"D:\fruit_disease_model.pth"
+dataset_dir = r"./archive (1)"
+model_path = r"./fruit_disease_model.pth"
 
 # --- Transforms ---
 transform = transforms.Compose([
